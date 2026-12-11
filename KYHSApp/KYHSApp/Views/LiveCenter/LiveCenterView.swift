@@ -204,7 +204,7 @@ struct LiveCenterView: View {
 
             var nextComponents = URLComponents()
             nextComponents.scheme = "https"
-            nextComponents.host = "live.youinsh.com"
+            nextComponents.host = "youyin.kangyuanhuashan.cn"
             nextComponents.path = "/livestream/watch/"
             nextComponents.queryItems = [
                 URLQueryItem(name: "liveid", value: "\(item.id)"),
@@ -222,7 +222,7 @@ struct LiveCenterView: View {
             }
 
             guard var authComponents = URLComponents(
-                string: "https://pyapi.youinsh.com/livestreamapi/v1/user/watch_from_app_xcx/"
+                string: "https://youyin.kangyuanhuashan.cn/livestreamapi/v1/user/watch_from_app_xcx/"
             ) else {
                 toastItem = ToastItem(message: "直播认证地址无效")
                 return
